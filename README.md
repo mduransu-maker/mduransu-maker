@@ -55,6 +55,14 @@ My contribution adds an interactive demo workspace, analytics improvements and t
 
 **[Try the demo ↗](https://mduransu-maker.github.io/smartmaintainer-demo/)** · [Demo source](https://github.com/mduransu-maker/smartmaintainer-demo) · [Pages build for the original project](https://github.com/alem187/SmartMaintainer/pull/2)
 
+### 06 · Kabelbaum Quoting MVP
+
+<a href="https://github.com/mduransu-maker/kabelbaum-quoting-mvp"><img src="https://raw.githubusercontent.com/mduransu-maker/kabelbaum-quoting-mvp/main/docs/demo.gif" alt="Kabelbaum quote workflow from CSV import to ERP handoff" width="100%"></a>
+
+Follow a cable-harness quote from CSV intake through clarification, validation, calculation and approval to an idempotent ERP handoff. FastAPI · PostgreSQL · React · Docker.
+
+**[Code & workflow →](https://github.com/mduransu-maker/kabelbaum-quoting-mvp)**
+
 ---
 
 ### Personal project · Fundament
