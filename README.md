@@ -2,10 +2,19 @@
 
 Practical tools for exploring systems, planning spaces and improving digital workflows. **Open a demo and try the work.**
 
+### 01 · Kabelbaum Quoting MVP
+
+<a href="https://github.com/mduransu-maker/kabelbaum-quoting-mvp"><img src="https://raw.githubusercontent.com/mduransu-maker/kabelbaum-quoting-mvp/main/docs/demo.gif" alt="Kabelbaum quote workflow from CSV import to ERP handoff" width="100%"></a>
+
+Follow a cable-harness quote from CSV intake through clarification, validation, calculation and approval to an idempotent ERP handoff. FastAPI · PostgreSQL · React · Docker.
+
+**[Code & workflow →](https://github.com/mduransu-maker/kabelbaum-quoting-mvp)**
+
+
 <table>
 <tr><td width="50%" valign="top">
 
-### 01 · Relay CRM
+### 02 · Relay CRM
 
 <a href="https://mduransu-maker.github.io/relay-crm/"><img src="https://raw.githubusercontent.com/mduransu-maker/relay-crm/main/docs/preview.png" alt="Relay CRM project pipeline with fictional data" width="100%"></a>
 
@@ -15,7 +24,7 @@ A white-label CRM for project sales: clarify missing context before a proposal, 
 
 </td><td width="50%" valign="top">
 
-### 02 · Modular Studio
+### 03 · Modular Studio
 
 <a href="https://mduransu-maker.github.io/modular-studio/"><img src="https://raw.githubusercontent.com/mduransu-maker/modular-studio/main/docs/preview.png" alt="Modular Studio real-time 3D space configurator" width="100%"></a>
 
@@ -27,7 +36,7 @@ Configure a modular space in real 3D: editable facade bays, room modules, finish
 
 <table><tr><td width="50%" valign="top">
 
-### 03 · FlowLab
+### 04 · FlowLab
 
 <a href="https://mduransu-maker.github.io/flowlab/"><img src="https://raw.githubusercontent.com/mduransu-maker/flowlab/main/docs/desktop.png" alt="FlowLab interactive process studio" width="100%"></a>
 
@@ -37,7 +46,7 @@ See where orders wait. Adjust capacity, automation and processing times, compare
 
 </td><td width="50%" valign="top">
 
-### 04 · SpaceSketch
+### 05 · SpaceSketch
 
 <a href="https://mduransu-maker.github.io/spacesketch/"><img src="https://raw.githubusercontent.com/mduransu-maker/spacesketch/main/docs/preview.png" alt="SpaceSketch space-planning interface" width="100%"></a>
 
@@ -47,21 +56,13 @@ Explore layouts in the browser, arrange components and export a PDF. A concept p
 
 </td></tr></table>
 
-### 05 · SmartMaintainer · contribution
+### 06 · SmartMaintainer · contribution
 
 <img src="https://raw.githubusercontent.com/alem187/SmartMaintainer/main/docs/workspace-desktop.png" alt="SmartMaintainer demo workspace with synthetic tickets" width="100%">
 
 My contribution adds an interactive demo workspace, analytics improvements and tests to an existing maintenance-management application. **[Contribution merged in PR #1 ↗](https://github.com/alem187/SmartMaintainer/pull/1)**
 
 **[Try the demo ↗](https://mduransu-maker.github.io/smartmaintainer-demo/)** · [Demo source](https://github.com/mduransu-maker/smartmaintainer-demo) · [Pages build for the original project](https://github.com/alem187/SmartMaintainer/pull/2)
-
-### 06 · Kabelbaum Quoting MVP
-
-<a href="https://github.com/mduransu-maker/kabelbaum-quoting-mvp"><img src="https://raw.githubusercontent.com/mduransu-maker/kabelbaum-quoting-mvp/main/docs/demo.gif" alt="Kabelbaum quote workflow from CSV import to ERP handoff" width="100%"></a>
-
-Follow a cable-harness quote from CSV intake through clarification, validation, calculation and approval to an idempotent ERP handoff. FastAPI · PostgreSQL · React · Docker.
-
-**[Code & workflow →](https://github.com/mduransu-maker/kabelbaum-quoting-mvp)**
 
 ---
 
