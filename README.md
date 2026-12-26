@@ -2,6 +2,16 @@
 
 Practical tools for exploring systems, planning spaces and improving digital workflows. **Open a demo and try the work.**
 
+### Latest creation · MicroFit
+
+<a href="https://sumarketing.de/microfit"><img src="assets/microfit-preview.png" alt="MicroFit compact widget, light settings, and daily movement balance" width="100%"></a>
+
+I have liked sitting at a computer since childhood, which is exactly why feeling healthy and moving regularly matters so much. MicroFit is a quiet, offline-first desktop movement companion for macOS and Windows: a floating glass widget that gently breaks up long desk sessions with short 5-minute routines, fair daily rotation across five body regions, and no cloud, accounts, or telemetry.
+
+Tauri 2 · Rust · React · TypeScript · macOS & Windows · 49 offline exercises · 58 automated tests · 100% local
+
+**[Download beta (macOS & Windows) ↗](https://sumarketing.de/microfit)** · [Code & releases](https://github.com/mduransu-maker/mywHealth)
+
 ### 01 · Kabelbaum Quoting MVP
 
 <a href="https://github.com/mduransu-maker/kabelbaum-quoting-mvp"><img src="https://raw.githubusercontent.com/mduransu-maker/kabelbaum-quoting-mvp/main/docs/demo.gif" alt="Kabelbaum quote workflow from CSV import to ERP handoff" width="100%"></a>
